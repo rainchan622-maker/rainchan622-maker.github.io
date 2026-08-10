@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zen — 隐私政策</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: #0a0a0a;
+      color: rgba(255,255,255,0.85);
+      padding: 60px 24px;
+      line-height: 1.8;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container { max-width: 720px; margin: 0 auto; }
+    h1 { font-size: 32px; font-weight: 900; color: #fff; margin-bottom: 8px; }
+    .date { color: rgba(255,255,255,0.3); font-size: 13px; margin-bottom: 40px; }
+    h2 { font-size: 18px; font-weight: 700; color: #fff; margin: 32px 0 12px; border-top: 1px solid rgba(255,255,255,0.06); padding-top: 32px; }
+    p { color: rgba(255,255,255,0.6); margin-bottom: 12px; }
+    ul { color: rgba(255,255,255,0.6); padding-left: 20px; margin-bottom: 12px; }
+    li { margin-bottom: 6px; }
+    strong { color: rgba(255,255,255,0.85); }
+    a { color: #818cf8; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>隐私政策</h1>
+    <p class="date">最后更新：2026 年 8 月 10 日</p>
+
+    <h2>概述</h2>
+    <p>Zen（领域词解）是一款 Chrome 浏览器扩展，帮助用户在阅读英文网页时获取领域专业术语的中文注释。我们高度重视用户隐私，本政策说明我们如何处理您的数据。</p>
+
+    <h2>我们收集什么</h2>
+    <p><strong>我们不收集任何个人身份信息。</strong></p>
+    <p>Zen 不要求注册账号、不收集邮箱、不追踪浏览历史、不使用任何分析或追踪 SDK。</p>
+    <p>以下数据<strong>仅存储于您的本地浏览器</strong>中，不会上传至任何服务器：</p>
+    <ul>
+      <li>您选择的专业领域偏好（如"软件开发"）</li>
+      <li>您配置的 DeepSeek API Key（加密存储在 Chrome Sync Storage）</li>
+      <li>您保存到词库的单词及其释义</li>
+      <li>查询历史记录（最多 20 条）</li>
+      <li>字体大小、主题色等界面偏好</li>
+    </ul>
+
+    <h2>数据如何传输</h2>
+    <p>当您选中单词并触发查询时：</p>
+    <ul>
+      <li>选中的单词及其所在句子的上下文（最多 500 字符）会发送至 <strong>DeepSeek API</strong>（api.deepseek.com）用于生成领域注释</li>
+      <li>单个英文单词会发送至 <strong>Free Dictionary API</strong>（api.dictionaryapi.dev）用于获取音标</li>
+      <li>传输过程使用 HTTPS 加密</li>
+      <li>我们不存储、不中转、不记录您的查询内容——请求直接从您的浏览器发往 API 服务商</li>
+    </ul>
+
+    <h2>第三方服务</h2>
+    <p>Zen 依赖以下第三方 API：</p>
+    <ul>
+      <li><strong>DeepSeek API</strong> — 用于生成领域专业注释。其隐私政策见 <a href="https://platform.deepseek.com/privacy" target="_blank">platform.deepseek.com/privacy</a></li>
+      <li><strong>Free Dictionary API</strong> — 用于获取英文单词音标。不传输任何用户标识信息</li>
+    </ul>
+
+    <h2>数据存储与清除</h2>
+    <p>所有数据存储于 Chrome 浏览器本地存储中。您可以随时：</p>
+    <ul>
+      <li>在扩展 Popup 中点击「清除缓存」清除所有缓存的释义数据</li>
+      <li>在词库页面点击「清空词库」删除所有保存的单词</li>
+      <li>卸载扩展时，Chrome 会自动清除该扩展的全部本地数据</li>
+    </ul>
+
+    <h2>权限说明</h2>
+    <p>Zen 请求以下 Chrome 权限，仅用于实现核心功能：</p>
+    <ul>
+      <li><strong>storage</strong> — 本地保存领域偏好和词库</li>
+      <li><strong>activeTab</strong> — 获取当前页面选中的文本</li>
+      <li><strong>contextMenus</strong> — 提供右键菜单「Zen 领域词解」</li>
+      <li><strong>host_permissions: api.deepseek.com</strong> — 调用 DeepSeek API</li>
+    </ul>
+
+    <h2>儿童隐私</h2>
+    <p>Zen 不面向 13 岁以下儿童，不会故意收集儿童的个人信息。</p>
+
+    <h2>政策更新</h2>
+    <p>我们可能会更新本隐私政策。更新版本将通过扩展更新分发。</p>
+
+    <h2>联系我们</h2>
+    <p>如果您对本隐私政策有任何疑问，请在扩展的 GitHub Issues 中提出，或通过 Chrome Web Store 的支持页面联系我们。</p>
+  </div>
+</body>
+</html>
